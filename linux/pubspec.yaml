@@ -1,0 +1,17 @@
+name: flutter_voice_commands_linux
+description: Linux implementation of the flutter_voice_commands plugin
+version: 0.0.1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      linux:
+        pluginClass: FlutterVoiceCommandsLinuxPlugin
