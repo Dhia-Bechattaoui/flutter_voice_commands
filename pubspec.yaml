@@ -1,6 +1,6 @@
 name: flutter_voice_commands
 description: Voice command recognition and processing for Flutter applications
-version: 0.0.1
+version: 0.0.2
 homepage: https://github.com/Dhia-Bechattaoui/flutter_voice_commands
 repository: https://github.com/Dhia-Bechattaoui/flutter_voice_commands
 issue_tracker: https://github.com/Dhia-Bechattaoui/flutter_voice_commands/issues
@@ -39,7 +39,7 @@ flutter:
       windows:
         pluginClass: FlutterVoiceCommandsWindowsPlugin
       macos:
-        pluginClass: FlutterVoiceCommandsMacosPlugin
+        pluginClass: FlutterVoiceCommandsPlugin
       linux:
         pluginClass: FlutterVoiceCommandsLinuxPlugin
 
